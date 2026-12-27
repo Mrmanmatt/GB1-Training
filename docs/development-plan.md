@@ -68,12 +68,22 @@
 - Add visual references where they genuinely clarify movement, while keeping instructor demonstrations authoritative.
 - Retain the compact, mobile-first design and ensure bottom navigation does not obscure content or form controls.
 
-## v0.6.0 — Installable and resilient
+## v0.6.0 — Installable, offline-ready & resilient backups (complete)
 
-- PWA installation support and service worker.
-- Offline app shell.
-- Improved backup validation and import/merge options.
-- Optional print-friendly curriculum view.
+- Add a web app manifest, standalone display mode and custom app icon.
+- Register a service worker and cache the app shell for offline use after the first successful online visit.
+- Provide browser-supported installation prompting and online/offline status.
+- Add iOS web-app metadata and manual Add to Home Screen guidance.
+- Upgrade exports to a versioned v2 backup while retaining v1 import compatibility.
+- Validate backup format, version, size and data structures before changing local state.
+- Offer explicit MERGE and REPLACE import paths; merging preserves existing values on conflicts and combines non-conflicting records/list entries.
+- Keep all personal records local-first, with no accounts or cloud sync.
+
+## v0.7.0 — Training insights and usability
+
+- Add a print-friendly curriculum and training summary.
+- Add useful journal insights such as attendance patterns and recently trained topics.
+- Improve backup management with clearer last-export reminders and restore confirmation.
 
 ## Design principles
 
