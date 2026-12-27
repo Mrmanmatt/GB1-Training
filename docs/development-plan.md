@@ -10,7 +10,7 @@
 - JSON export/import.
 - Source-confidence notes for unreadable transcription.
 
-## v0.2.0 — Clickable technique library (current)
+## v0.2.0 — Clickable technique library
 
 - Represent legible, named curriculum techniques as individual clickable entries.
 - Provide beginner-friendly explanations: what it is, purpose, basic mechanics and common mistakes.
@@ -20,12 +20,17 @@
 - Mark unclear curriculum text for verification instead of guessing.
 - Maintain a clear distinction between curriculum wording, general study guidance and instructor-specific teaching.
 
-## v0.3.0 — Training journal
+## v0.3.0 — Training journal (current)
 
-- Add dated attendance entries rather than relying only on a class completion tick.
-- Record instructor / training partner if wanted.
-- Separate class notes, questions, wins and things to revisit.
-- Show recent training history.
+- Add dated attendance entries independent of curriculum completion.
+- Support GB1 Class A, GB1 Class B, open mat, private lesson and other training.
+- Optionally link an entry to a curriculum week.
+- Optionally record instructor and training partner.
+- Separate reflections into what was worked on, small wins, questions and things to revisit.
+- Show recent training history and total sessions logged.
+- Allow entries to be edited or deleted.
+- Include journal records in the existing JSON export/import.
+- Keep all personal data local-first.
 
 ## v0.4.0 — Revisit and retention
 
@@ -58,3 +63,4 @@
 - Preserve source wording and clearly flag uncertain transcription.
 - Never invent curriculum content to fill gaps in a low-resolution source.
 - Technique guides support learning but do not replace the instructor's live demonstration.
+- Attendance history is separate from curriculum completion; a session log must never silently tick off a syllabus class.
