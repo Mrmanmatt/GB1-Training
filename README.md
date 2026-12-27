@@ -2,20 +2,25 @@
 
 A private, personal GB1 curriculum companion and training journal.
 
-**Current version:** 0.2.0  
+**Current version:** 0.3.0  
 **Entry point:** [index.html](index.html)  
 **Live app:** https://mrmanmatt.github.io/GB1-Training/
 
-## Features in v0.2.0
+## Features in v0.3.0
 
 - Responsive dashboard designed for phone and desktop.
 - 16-week curriculum navigation, with Class A and Class B.
-- Per-class completion tracking.
-- Clickable beginner technique guides for the legible, named techniques in the supplied curriculum.
+- Per-class curriculum completion tracking.
+- Clickable beginner technique guides for legible, named techniques in the supplied curriculum.
 - Technique explanations covering purpose, basic mechanics and common beginner mistakes.
 - Individual technique learning status: Not covered, Introduced, Learning, Practising, Comfortable.
 - Separate personal notes and instructor notes for each technique.
-- Weekly training journal notes, saved automatically in the browser.
+- Dated training journal entries, independent of curriculum completion.
+- Session types: GB1 Class A, GB1 Class B, Open mat, Private lesson and Other training.
+- Optional curriculum week, instructor and training partner for each session.
+- Separate session reflections for what was worked on, small wins, questions and things to revisit.
+- Recent session history with edit and delete controls.
+- Weekly training notes.
 - Search across week titles and themes.
 - JSON export/import for backing up or moving personal progress.
 - No account, backend, analytics or external dependencies.
@@ -33,7 +38,7 @@ The roadmap is deliberately incremental. Curriculum facts, general technique exp
 - JSON export/import.
 - Source-confidence notes for unreadable transcription.
 
-### v0.2.0 — Clickable technique library (current)
+### v0.2.0 — Clickable technique library
 - Represent legible curriculum techniques as individual clickable entries.
 - Provide beginner-friendly explanations: what it is, purpose, basic mechanics and common mistakes.
 - Track each technique independently using learning statuses.
@@ -41,11 +46,16 @@ The roadmap is deliberately incremental. Curriculum facts, general technique exp
 - Preserve technique records in JSON backups.
 - Do not invent unreadable curriculum entries; mark uncertain source text for verification.
 
-### v0.3.0 — Training journal
-- Add dated attendance entries rather than relying only on a class completion tick.
-- Record instructor / training partner if wanted.
-- Separate class notes, questions, wins and things to revisit.
-- Show recent training history.
+### v0.3.0 — Training journal (current)
+- Add dated attendance entries independent of curriculum completion.
+- Support GB1 Class A, GB1 Class B, open mat, private lesson and other training.
+- Optionally link an entry to a curriculum week.
+- Optionally record instructor and training partner.
+- Separate reflections into what was worked on, small wins, questions and things to revisit.
+- Show recent training history and total sessions logged.
+- Allow entries to be edited or deleted.
+- Include journal records in the existing JSON export/import.
+- Keep all personal data local-first.
 
 ### v0.4.0 — Revisit and retention
 - Dedicated revisit queue across all curriculum weeks.
@@ -73,7 +83,7 @@ Open `index.html` in a browser, or enable GitHub Pages for the repository (Setti
 
 Progress and notes are stored in the browser's local storage on the device/browser being used. They are not automatically synchronised between devices. Use **Export data** regularly and keep the JSON backup somewhere safe. Import a backup using **Import**.
 
-The app keeps class progress, weekly notes, technique statuses, personal technique notes and instructor notes in the same exportable local data object. Older v0.1 backups remain importable.
+The export includes class progress, weekly notes, technique statuses, personal technique notes, instructor notes and dated training journal entries. Older v0.1 and v0.2 backups remain importable; older backups simply contain no journal entries.
 
 ## Curriculum source and accuracy
 
