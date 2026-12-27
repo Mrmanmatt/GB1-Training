@@ -2,9 +2,15 @@
 
 A private, personal GB1 curriculum companion and training journal.
 
-**Current version:** 0.3.0  
+**Current version:** 0.3.1  
 **Entry point:** [index.html](index.html)  
 **Live app:** https://mrmanmatt.github.io/GB1-Training/
+
+## Latest patch: v0.3.1
+
+- Fixed escaped newline characters that interfered with curriculum rendering.
+- Made the session-entry form a collapsed-by-default expandable section.
+- Automatically expands the session editor when editing an existing journal entry.
 
 ## Features in v0.3.0
 
