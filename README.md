@@ -119,6 +119,13 @@ The roadmap is deliberately incremental. Curriculum facts, general technique exp
 
 Open `index.html` in a browser, or enable GitHub Pages for the repository (Settings → Pages → deploy from the `main` branch, root folder).
 
+## Installing and offline use
+
+- **Android / Chrome:** open the live app while online, use the browser menu and choose **Install app** or **Add to Home screen**. If Chrome offers an in-app Install app button, you can use that instead.
+- **iPhone / iPad:** open the app in Safari, tap **Share**, then choose **Add to Home Screen**.
+- Open the app once while online so the service worker can cache the app shell. After that, the curriculum and locally saved notes can load offline in the installed app or supported browser.
+- The small status label in the header shows whether the device is currently online or offline.
+
 ## Personal data
 
 Progress and notes are stored in the browser's local storage on the device/browser being used. They are not automatically synchronised between devices. Use **Export data** regularly and keep the JSON backup somewhere safe. Import a backup using **Import**.
