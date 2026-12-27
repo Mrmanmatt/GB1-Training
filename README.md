@@ -13,7 +13,7 @@ A private, personal GB1 curriculum companion and training journal.
 - Review a technique and schedule its next reminder, or remove it when comfortable.
 - Record specific mistakes and sticking points against a technique.
 - Track each sticking point independently through Still tricky, Getting easier and Resolved outcomes.
-- Revisit intervals adapt to progress: a difficult point returns the next day; improving points return after a few days, then a week after repeated improvement.
+- Revisit intervals adapt to progress: a difficult point returns the next day; improving points are spaced out progressively (3, 7, 14 and 30 days) as confidence builds.
 - Filter the queue to all items, techniques only or mistakes / sticking points only.
 - Keep review history and revisit records in the existing local data and JSON backups.
 
