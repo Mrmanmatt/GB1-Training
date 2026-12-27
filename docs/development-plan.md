@@ -44,12 +44,18 @@
 - Keep review history and revisit records in local storage and JSON backups.
 - Mistakes are separate learning records, not permanent penalties or reductions to technique status.
 
-## v0.5.0 — Connected BJJ knowledge base
+## v0.5.0 — Connected BJJ knowledge base and app navigation
 
+- Restructure the main page into a clean Home dashboard, keeping the curriculum and key progress visible without displaying every tool at once.
+- Add persistent three-item bottom navigation: Log session, Revisit and Knowledge.
+- Log session opens the training journal; Revisit opens the retention queue; Knowledge opens the glossary and connected technique library.
+- Keep the GB1 brand/logo in the top-left as a consistent Home navigation control from every section.
+- Keep curriculum exploration accessible from Home.
 - Position glossary and beginner terminology.
 - Link techniques that share positions, transitions or common follow-ups.
 - Show technique relationships and simple learning pathways.
 - Add visual references where they genuinely clarify movement, while keeping instructor demonstrations authoritative.
+- Retain the compact, mobile-first design and ensure bottom navigation does not obscure content or form controls.
 
 ## v0.6.0 — Installable and resilient
 
