@@ -2,9 +2,20 @@
 
 A private, personal GB1 curriculum companion and training journal.
 
-**Current version:** 0.3.1  
+**Current version:** 0.4.0  
 **Entry point:** [index.html](index.html)  
 **Live app:** https://mrmanmatt.github.io/GB1-Training/
+
+## v0.4.0 — Revisit & retention
+
+- Dedicated revisit queue, separate from the curriculum completion tracker.
+- Flag an individual technique for another review and record why it needs attention.
+- Review a technique and schedule its next reminder, or remove it when comfortable.
+- Record specific mistakes and sticking points against a technique.
+- Track each sticking point independently through Still tricky, Getting easier and Resolved outcomes.
+- Revisit intervals adapt to progress: a difficult point returns the next day; improving points return after a few days, then a week after repeated improvement.
+- Filter the queue to all items, techniques only or mistakes / sticking points only.
+- Keep review history and revisit records in the existing local data and JSON backups.
 
 ## Latest patch: v0.3.1
 
