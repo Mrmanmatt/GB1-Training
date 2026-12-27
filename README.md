@@ -2,9 +2,20 @@
 
 A private, personal GB1 curriculum companion and training journal.
 
-**Current version:** 0.5.0  
+**Current version:** 0.6.0  
 **Entry point:** [index.html](index.html)  
 **Live app:** https://mrmanmatt.github.io/GB1-Training/
+
+## v0.6.0 — Installable, offline-ready & resilient backups
+
+- Added a web app manifest with standalone display, app identity, theme colours and a custom GB1 icon.
+- Added a service worker that caches the app shell and serves the last available app page when offline.
+- Added browser-supported installation prompting and an online/offline status indicator.
+- Added iOS web-app metadata; on iPhone/iPad, use the browser Share menu and Add to Home Screen where supported.
+- Upgraded JSON exports to a named v2 backup format while retaining support for older v1 backups.
+- Added import validation for file size, backup format, supported version and expected data structures before changing local data.
+- Added explicit MERGE and REPLACE import choices. Merge keeps existing values where records conflict and combines non-conflicting records and list entries.
+- Kept personal training data in local browser storage; offline access and installation do not add cloud sync or accounts.
 
 ## v0.5.0 — Dashboard, navigation & knowledge base
 
@@ -112,7 +123,7 @@ Open `index.html` in a browser, or enable GitHub Pages for the repository (Setti
 
 Progress and notes are stored in the browser's local storage on the device/browser being used. They are not automatically synchronised between devices. Use **Export data** regularly and keep the JSON backup somewhere safe. Import a backup using **Import**.
 
-The export includes class progress, weekly notes, technique statuses, personal technique notes, instructor notes and dated training journal entries. Older v0.1 and v0.2 backups remain importable; older backups simply contain no journal entries.
+The export includes class progress, weekly notes, technique statuses, personal technique notes, instructor notes, revisit history, mistakes and dated training journal entries. Imports can be merged with existing local data or replace it; merge keeps the current device's values where records conflict. Older v0.1 and v0.2 backups remain importable; older backups simply contain no journal entries.
 
 ## Curriculum source and accuracy
 
