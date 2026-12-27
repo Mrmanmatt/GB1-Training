@@ -32,12 +32,17 @@
 - Include journal records in the existing JSON export/import.
 - Keep all personal data local-first.
 
-## v0.4.0 — Revisit and retention
+## v0.4.0 — Revisit and retention (current)
 
-- Dedicated revisit queue across all curriculum weeks.
-- Let the user record whether a revisit felt easier or remains difficult.
-- Gradually retire techniques from the queue as confidence improves.
-- Filter by position, class, status and revisit flag.
+- Dedicated revisit queue, separate from curriculum completion tracking.
+- Flag an individual technique for another review and record why it needs attention.
+- Review a technique and schedule its next reminder, or remove it when comfortable.
+- Record specific mistakes and sticking points against a technique.
+- Track each sticking point independently through Still tricky, Getting easier and Resolved outcomes.
+- Revisit intervals adapt to progress: a difficult point returns the next day; improving points return after a few days, then a week after repeated improvement.
+- Filter the queue to all items, techniques only or mistakes / sticking points only.
+- Keep review history and revisit records in local storage and JSON backups.
+- Mistakes are separate learning records, not permanent penalties or reductions to technique status.
 
 ## v0.5.0 — Connected BJJ knowledge base
 
