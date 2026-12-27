@@ -2,9 +2,21 @@
 
 A private, personal GB1 curriculum companion and training journal.
 
-**Current version:** 0.4.0  
+**Current version:** 0.5.0  
 **Entry point:** [index.html](index.html)  
 **Live app:** https://mrmanmatt.github.io/GB1-Training/
+
+## v0.5.0 — Dashboard, navigation & knowledge base
+
+- Reorganised the app into a Home dashboard, Training Journal, Revisit & Retention, and Knowledge views.
+- Added persistent three-button bottom navigation for Log session, Revisit and Knowledge.
+- Made the GB1 logo in the top-left a Home button from every view.
+- Kept curriculum exploration on Home, with the existing 16-week progress and class tracking.
+- Moved the training journal and revisit queue into dedicated views without changing their underlying local data.
+- Added a beginner glossary covering core positions and movements.
+- Added a searchable technique library generated from the GB1 curriculum.
+- Added related-technique links based on shared curriculum weeks and positions.
+- Kept JSON import/export and placed the app version in the footer.
 
 ## v0.4.0 — Revisit & retention
 
