@@ -22,6 +22,38 @@
 
 .install-hint{margin:12px 0 18px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:#fff;color:var(--muted);font-size:12px}.install-hint strong{color:var(--ink)}.connection-status{font-size:10px}.backup-help{font-size:12px;color:var(--muted);margin-top:8px}
 
+
+/* v0.7.0 — Game Maps */
+.game-map-panel{padding:20px;margin-bottom:18px}
+.game-map-intro{background:#f1f7fb;border:1px solid #dceaf3;border-radius:13px;padding:13px 14px;margin:14px 0}
+.game-map-intro strong{display:block;font-size:13px;margin-bottom:3px}
+.game-map-intro p{margin:0;color:#52697c;font-size:12px}
+.map-legend{display:flex;gap:7px;flex-wrap:wrap;margin:12px 0 16px}
+.map-legend span,.map-status{display:inline-flex;align-items:center;gap:5px;font-size:10px;color:var(--muted)}
+.map-dot{width:8px;height:8px;border-radius:50%;display:inline-block;background:#aeb9c3}
+.map-dot.introduced{background:#4c91c5}.map-dot.learning{background:#d5a13c}.map-dot.practising{background:#d18a32}.map-dot.comfortable{background:#39936c}
+.map-search{margin:0 0 12px}
+.map-position-list{display:grid;gap:9px}
+.map-position{border:1px solid var(--line);border-radius:13px;background:#fff;overflow:hidden}
+.map-position>summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:13px 14px}
+.map-position>summary::-webkit-details-marker{display:none}
+.map-position>summary strong{font-size:14px;display:block}
+.map-position>summary small{font-size:11px;color:var(--muted);display:block;margin-top:2px}
+.map-position[open]>summary{background:#f7fafc;border-bottom:1px solid var(--line)}
+.map-expand{width:27px;height:27px;display:grid;place-items:center;border-radius:50%;background:var(--blue2);color:var(--blue);font-size:18px;flex:0 0 auto}
+.map-position[open] .map-expand{transform:rotate(45deg)}
+.map-techniques{padding:9px;display:grid;gap:7px}
+.map-technique{width:100%;border:1px solid #e5ebf0;background:#fff;border-radius:10px;padding:10px 11px;display:flex;align-items:center;justify-content:space-between;gap:10px;text-align:left;color:var(--ink)}
+.map-technique:hover{background:#f7fafc}
+.map-technique strong{font-size:12px;display:block;line-height:1.35}
+.map-technique small{font-size:10px;color:var(--muted);display:block;margin-top:4px}
+.map-technique .arrow{color:var(--blue);font-size:18px;flex:0 0 auto}
+.map-position-note{border-top:1px solid var(--line);padding:11px 10px 3px;margin-top:2px}
+.map-position-note label{display:block;font-size:11px;font-weight:750;margin-bottom:5px;color:#40576b}
+.map-position-note textarea{width:100%;min-height:65px;resize:vertical;border:1px solid var(--line);border-radius:9px;padding:9px 10px;font:13px/1.4 inherit;color:var(--ink)}
+.map-footnote{font-size:11px;color:var(--muted);margin:13px 2px 0}
+@media(max-width:600px){.game-map-panel{padding:15px}.map-position>summary{padding:12px}.map-technique{padding:11px}.map-position-note textarea{min-height:76px}}
+
 </style>
 </head>
 <body><main class="shell">
@@ -66,9 +98,10 @@
 
 </div>
 <div class="app-view" id="knowledgeView" hidden><section class="panel knowledge-panel"><div class="eyebrow" style="color:var(--blue);opacity:1">Your growing reference library</div><h1>Knowledge base</h1><p class="sub">Learn the language of BJJ and explore how GB1 techniques fit together.</p><h2 class="knowledge-subhead">Position & movement glossary</h2><div class="glossary-grid" id="glossaryList"></div><h2 class="knowledge-subhead">GB1 technique library</h2><input class="search" id="knowledgeSearch" placeholder="Find a technique or position..." aria-label="Search knowledge base"><div id="knowledgeList"><div class="empty">Loading curriculum techniques…</div></div></section></div>
+<div class="app-view" id="gameMapView" hidden><section class="panel game-map-panel"><div class="eyebrow" style="color:var(--blue);opacity:1">Your BJJ game, connected</div><h1 style="font-size:27px;margin:5px 0">Game Maps</h1><p class="sub">Explore the positions you encounter, the techniques available from them and how your understanding is developing.</p><div class="game-map-intro"><strong>Start with where you are.</strong><p>Choose a position to reveal its connected GB1 techniques. Open any technique for its guide, learning record and related techniques. Add your own reminders as your game develops.</p></div><div class="map-legend"><span><i class="map-dot"></i> Not covered</span><span><i class="map-dot introduced"></i> Introduced</span><span><i class="map-dot learning"></i> Learning</span><span><i class="map-dot practising"></i> Practising</span><span><i class="map-dot comfortable"></i> Comfortable</span></div><input class="search map-search" id="gameMapSearch" placeholder="Find a position or technique..." aria-label="Search game map"><div id="gameMapList"><div class="empty">Loading your game map…</div></div><p class="map-footnote">The map is built from techniques already present in your GB1 curriculum guides. Your notes and learning records stay on this device and are included in your normal backup.</p></section></div>
 </main>
-<nav class="bottom-nav" id="bottomNav" aria-label="Main navigation"><button type="button" data-view="journal"><span class="nav-icon">✎</span><span>Log session</span></button><button type="button" data-view="review"><span class="nav-icon">↻</span><span>Revisit</span></button><button type="button" data-view="knowledge"><span class="nav-icon">▤</span><span>Knowledge</span></button></nav>
-<footer class="app-footer">GB1 Training <span class="footer-version">v0.6.0</span></footer>
+<nav class="bottom-nav" id="bottomNav" aria-label="Main navigation"><button type="button" data-view="journal"><span class="nav-icon">✎</span><span>Log session</span></button><button type="button" data-view="review"><span class="nav-icon">↻</span><span>Revisit</span></button><button type="button" data-view="knowledge"><span class="nav-icon">▤</span><span>Knowledge</span></button><button type="button" data-view="gameMap"><span class="nav-icon">⌘</span><span>Game Map</span></button></nav>
+<footer class="app-footer">GB1 Training <span class="footer-version">v0.7.0</span></footer>
 <div class="tech-modal" id="techModal" aria-hidden="true"><section class="tech-dialog" role="dialog" aria-modal="true" aria-labelledby="techTitle"><div id="techContent"></div></section></div>
 <script>
 const curriculum = [
@@ -230,8 +263,34 @@ function curriculumTechniques(){let found=new Map();curriculum.forEach(w=>["a","
 function renderKnowledge(){let host=document.getElementById("knowledgeList");if(!host)return;renderGlossary();let q=(document.getElementById("knowledgeSearch").value||"").trim().toLowerCase(),items=curriculumTechniques().filter(x=>(x.title+" "+x.weeks.join(" ")).toLowerCase().includes(q)).sort((a,b)=>a.title.localeCompare(b.title));host.innerHTML=items.length?'<div class="knowledge-list">'+items.map(x=>'<button class="knowledge-entry" type="button" data-knowledge-tech="'+escapeHtml(x.title)+'"><span><strong>'+escapeHtml(x.title)+'</strong><small>Week '+x.weeks.join(", ")+'</small></span><span class="arrow">›</span></button>').join("")+'</div>':'<div class="empty">No matching curriculum techniques found.</div>';host.querySelectorAll("[data-knowledge-tech]").forEach(b=>b.onclick=()=>openTechnique(b.dataset.knowledgeTech))}
 function relatedTechniques(title){let current=getTechnique(title);if(!current)return[];let weekSet=new Set();curriculumTechniques().forEach(x=>{if(x.title===title)x.weeks.forEach(w=>weekSet.add(w))});return curriculumTechniques().filter(x=>x.title!==title&&(getTechnique(x.title).position===current.position||x.weeks.some(w=>weekSet.has(w)))).slice(0,6)}
 let currentView="home";
-function showView(name){currentView=name;document.querySelectorAll(".app-view").forEach(v=>v.hidden=v.id!==({home:"homeView",journal:"journalView",review:"reviewView",knowledge:"knowledgeView"}[name]));document.querySelectorAll("[data-view]").forEach(b=>b.classList.toggle("active",b.dataset.view===name));if(name==="journal")renderJournal();if(name==="review")renderReviewQueue();if(name==="knowledge")renderKnowledge();window.scrollTo({top:0,behavior:"instant"})}
+function showView(name){currentView=name;document.querySelectorAll(".app-view").forEach(v=>v.hidden=v.id!==({home:"homeView",journal:"journalView",review:"reviewView",knowledge:"knowledgeView",gameMap:"gameMapView"}[name]));document.querySelectorAll("[data-view]").forEach(b=>b.classList.toggle("active",b.dataset.view===name));if(name==="journal")renderJournal();if(name==="review")renderReviewQueue();if(name==="knowledge")renderKnowledge();if(name==="gameMap")renderGameMap();window.scrollTo({top:0,behavior:"instant"})}
 function renderKnowledge(){let host=document.getElementById("knowledgeList");if(!host)return;let q=(document.getElementById("knowledgeSearch").value||"").trim().toLowerCase(),found=new Map();curriculum.forEach(w=>["a","b"].forEach(k=>["self","sport","drill","specific"].forEach(group=>String(w[k][group]||"").split("\n").forEach(line=>{let title=line.replace(/^\s*\d+\.\s*/,"").trim();if(title&&getTechnique(title))found.set(title,{title,week:w.week,theme:w.theme})}))));let items=[...found.values()].filter(x=>(x.title+" "+x.theme+" week "+x.week).toLowerCase().includes(q)).sort((a,b)=>a.title.localeCompare(b.title));host.innerHTML=items.length?'<div class="knowledge-list">'+items.map(x=>'<button class="knowledge-entry" type="button" data-knowledge-tech="'+escapeHtml(x.title)+'"><span><strong>'+escapeHtml(x.title)+'</strong><small>Week '+x.week+' · '+escapeHtml(x.theme)+'</small></span><span class="arrow">›</span></button>').join("")+'</div>':'<div class="empty">No matching curriculum techniques found.</div>';host.querySelectorAll("[data-knowledge-tech]").forEach(b=>b.onclick=()=>openTechnique(b.dataset.knowledgeTech))}
+
+function renderGameMap(){
+ const host=document.getElementById("gameMapList");if(!host)return;
+ const query=(document.getElementById("gameMapSearch").value||"").trim().toLowerCase();
+ const groups=new Map();
+ curriculumTechniques().forEach(item=>{
+  const guide=getTechnique(item.title);if(!guide)return;
+  const position=guide.position||"Other positions";
+  if(!groups.has(position))groups.set(position,[]);
+  groups.get(position).push(item);
+ });
+ const entries=[...groups.entries()].sort((a,b)=>a[0].localeCompare(b[0])).map(([position,items])=>({position,items:items.filter(item=>(position+" "+item.title+" "+(item.weeks||[]).join(" ")).toLowerCase().includes(query))})).filter(group=>group.items.length);
+ if(!entries.length){host.innerHTML='<div class="empty">No matching positions or techniques. Try a broader search.</div>';return}
+ host.innerHTML='<div class="map-position-list">'+entries.map((group,index)=>{
+  const position=group.position,notes=(state.gameMapNotes&&state.gameMapNotes[position])||"";
+  const counts=group.items.reduce((acc,item)=>{const rec=state.techniques[techSlug(item.title)]||{};const status=rec.status||"Not covered";acc[status]=(acc[status]||0)+1;return acc},{});
+  const summary=group.items.length+" technique"+(group.items.length===1?"":"s")+" · "+Object.entries(counts).map(([k,v])=>v+" "+k.toLowerCase()).join(" · ");
+  return '<details class="map-position" '+(index===0?'open':'')+'><summary><span><strong>'+escapeHtml(position)+'</strong><small>'+escapeHtml(summary)+'</small></span><span class="map-expand">+</span></summary><div class="map-techniques">'+group.items.sort((a,b)=>a.title.localeCompare(b.title)).map(item=>{
+   const record=state.techniques[techSlug(item.title)]||{},status=record.status||"Not covered",slug=status.toLowerCase().replace(/[^a-z]+/g,"-");
+   return '<button type="button" class="map-technique" data-map-tech="'+escapeHtml(item.title)+'"><span><strong>'+escapeHtml(item.title.replace(/^\s*\d+\.\s*/,""))+'</strong><small>Week '+(item.weeks||[]).join(", ")+' · '+escapeHtml(status)+'</small></span><span class="map-status"><i class="map-dot '+escapeHtml(slug)+'"></i><span class="arrow">›</span></span></button>';
+  }).join("")+'<div class="map-position-note"><label for="map-note-'+escapeHtml(techSlug(position))+'">Your notes for '+escapeHtml(position)+'</label><textarea id="map-note-'+escapeHtml(techSlug(position))+'" data-map-note="'+escapeHtml(position)+'" placeholder="What do you want to remember from this position? What do you need to ask your instructor?">'+escapeHtml(notes)+'</textarea></div></div></details>';
+ }).join("")+'</div>';
+ host.querySelectorAll("[data-map-tech]").forEach(button=>button.onclick=()=>openTechnique(button.dataset.mapTech));
+ host.querySelectorAll("[data-map-note]").forEach(area=>area.oninput=()=>{state.gameMapNotes=state.gameMapNotes||{};state.gameMapNotes[area.dataset.mapNote]=area.value;localStorage.setItem(KEY,JSON.stringify(state))});
+}
+document.getElementById("gameMapSearch").addEventListener("input",renderGameMap);
 document.getElementById("homeButton").onclick=()=>showView("home");
 document.querySelectorAll("[data-view]").forEach(b=>b.onclick=()=>showView(b.dataset.view));
 document.getElementById("knowledgeSearch").addEventListener("input",renderKnowledge);
