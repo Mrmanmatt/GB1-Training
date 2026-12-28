@@ -79,7 +79,16 @@
 - Offer explicit MERGE and REPLACE import paths; merging preserves existing values on conflicts and combines non-conflicting records/list entries.
 - Keep all personal records local-first, with no accounts or cloud sync.
 
-## v0.7.0 — Training insights and usability
+## v0.7.0 — Game Maps (complete)
+
+- Add a dedicated Game Maps view to the persistent bottom navigation.
+- Generate expandable position groups from the existing GB1 curriculum technique guides.
+- Search positions and techniques, and open a technique directly in its existing guide.
+- Show each technique's current learning status without changing that status.
+- Add locally saved notes for each position; retain them in normal JSON backups.
+- Use a compact, touch-first layout that reveals one position group at a time.
+
+## v0.8.0 — Training insights and usability (planned)
 
 - Add a print-friendly curriculum and training summary.
 - Add useful journal insights such as attendance patterns and recently trained topics.
