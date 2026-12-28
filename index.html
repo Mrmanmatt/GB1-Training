@@ -50,8 +50,9 @@
 .map-technique .arrow{color:var(--blue);font-size:18px;flex:0 0 auto}
 .map-position-note{border-top:1px solid var(--line);padding:11px 10px 3px;margin-top:2px}
 .map-position-note label{display:block;font-size:11px;font-weight:750;margin-bottom:5px;color:#40576b}
-.map-position-note textarea{width:100%;min-height:65px;resize:vertical;border:1px solid var(--line);border-radius:9px;padding:9px 10px;font:13px/1.4 inherit;color:var(--ink)}
+.map-position-note textarea{width:100%;min-height:65px;resize:vertical;border:1px solid var(--line);border-radius:9px;padding:9px 10px;font:inherit;font-size:13px;line-height:1.4;color:var(--ink)}
 .map-footnote{font-size:11px;color:var(--muted);margin:13px 2px 0}
+.bottom-nav{grid-template-columns:repeat(4,minmax(0,1fr))}
 @media(max-width:600px){.game-map-panel{padding:15px}.map-position>summary{padding:12px}.map-technique{padding:11px}.map-position-note textarea{min-height:76px}}
 
 </style>
@@ -154,7 +155,7 @@ function closeTechnique(){let modal=document.getElementById("techModal");modal.c
 const KEY="gb1-training-v1";let state=load();let selected=1;let activeTab="both";
 function isPlainObject(value){return !!value&&typeof value==="object"&&!Array.isArray(value)&&Object.getPrototypeOf(value)===Object.prototype}
 function cleanMap(value){let out={};if(isPlainObject(value))Object.keys(value).forEach(k=>{if(k!=="__proto__"&&k!=="constructor"&&k!=="prototype")out[k]=value[k]});return out}
-function normaliseState(s){if(!isPlainObject(s))throw new Error("Backup data must contain a state object.");let out={...s};["classes","notes","techNotes","techniques"].forEach(k=>{if(out[k]!==undefined&&!isPlainObject(out[k]))throw new Error("The "+k+" section is not valid.");out[k]=cleanMap(out[k])});if(out.sessions!==undefined&&!Array.isArray(out.sessions))throw new Error("The training journal is not a valid list.");out.sessions=(out.sessions||[]).map((x,i)=>{if(!isPlainObject(x))throw new Error("Training session "+(i+1)+" is not valid.");return x});return out}
+function normaliseState(s){if(!isPlainObject(s))throw new Error("Backup data must contain a state object.");let out={...s};["classes","notes","techNotes","techniques","gameMapNotes"].forEach(k=>{if(out[k]!==undefined&&!isPlainObject(out[k]))throw new Error("The "+k+" section is not valid.");out[k]=cleanMap(out[k])});if(out.sessions!==undefined&&!Array.isArray(out.sessions))throw new Error("The training journal is not a valid list.");out.sessions=(out.sessions||[]).map((x,i)=>{if(!isPlainObject(x))throw new Error("Training session "+(i+1)+" is not valid.");return x});return out}
 function load(){try{let raw=localStorage.getItem(KEY);let s=raw?JSON.parse(raw):{};return normaliseState(s)}catch{return{classes:{},notes:{},techNotes:{},techniques:{},sessions:[]}}}
 function save(){localStorage.setItem(KEY,JSON.stringify(state));renderList();renderStats();if(document.getElementById("sessionHistory"))renderJournal();if(document.getElementById("reviewQueue"))renderReviewQueue()}
 
