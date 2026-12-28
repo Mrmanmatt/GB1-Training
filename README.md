@@ -6,6 +6,16 @@ A private, personal GB1 curriculum companion and training journal.
 **Entry point:** [index.html](index.html)  
 **Live app:** https://mrmanmatt.github.io/GB1-Training/
 
+## v0.7.0 — Game Maps
+
+- Added a dedicated Game Maps view to the persistent bottom navigation.
+- Built expandable position groups from the existing GB1 curriculum technique guides; no unverified techniques are invented.
+- Added searchable position and technique exploration, with direct links into the existing technique guides.
+- Displayed each technique's current learning status in the map.
+- Added personal notes for each position, saved locally and included automatically in JSON backups.
+- Designed position groups, technique rows, search and note fields for touch-first mobile use.
+- Preserved the existing curriculum, journal, revisit queue, learning records and backup format.
+
 ## v0.6.0 — Installable, offline-ready & resilient backups
 
 - Added a web app manifest with standalone display, app identity, theme colours and a custom GB1 icon.
