@@ -88,7 +88,17 @@
 - Add locally saved notes for each position; retain them in normal JSON backups.
 - Use a compact, touch-first layout that reveals one position group at a time.
 
-## v0.8.0 — Training insights and usability (planned)
+## v0.8.0 — Problem-solving learning system (complete)
+
+- Expand technique guides with problem, objective, principles, if-successful and if-blocked decisions, and rolling observations.
+- Add the four broad phases: escape inferior positions, generate offence, maintain top position and submissions.
+- Distinguish GB1 instruction, independent study, personal observation and other instruction.
+- Add gradual application tracking without encouraging premature or unsafe resistance.
+- Add a five-step study loop and distinguish information gaps from application gaps.
+- Extend the journal to record understanding separately from application under resistance.
+- Preserve all new fields in local storage and existing versioned backups.
+
+## v0.9.0 — Training insights and usability (planned)
 
 - Add a print-friendly curriculum and training summary.
 - Add useful journal insights such as attendance patterns and recently trained topics.
