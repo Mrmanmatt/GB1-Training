@@ -2,9 +2,20 @@
 
 A private, personal GB1 curriculum companion and training journal.
 
-**Current version:** 0.6.0  
+**Current version:** 0.8.0  
 **Entry point:** [index.html](index.html)  
 **Live app:** https://mrmanmatt.github.io/GB1-Training/
+
+## v0.8.0 — Problem-solving learning system
+
+- Expanded technique guides with a problem-solving map: problem, objective, underlying principles, next decision if successful, alternative if blocked, and live-training observations.
+- Added a phase classification based on the learning framework: escapes, generating offence, maintaining top position and submissions.
+- Added source tracking to distinguish GB1 class instruction, independent study, personal observation and other instruction.
+- Added a gradual application tracker from cooperative drilling through varied-partner application; this is a reflection aid, not a pressure target.
+- Added a compact study loop: identify a real gap, study a short relevant section, extract the principle, apply it and refine the notes.
+- Clarified information gaps versus application gaps so the next learning step is easier to identify.
+- Extended the training journal with separate reflections for conceptual understanding and application under resistance.
+- Kept all new records in existing local storage and v2 JSON backups; older backups remain compatible.
 
 ## v0.7.0 — Game Maps
 
